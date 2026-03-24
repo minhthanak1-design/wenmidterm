@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanak Portfolio - IT Student</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { scroll-behavior: smooth; }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+      url('https://images.unsplash.com/photo-1518779578993-ec3579fee39f');
+      background-size: cover;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .section { padding: 70px 0; }
+
+    .card {
+      transition: 0.3s;
+      overflow: hidden;
+      border: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .qr-img {
+      max-width: 200px;
+      border-radius: 15px;
+      display: block;
+      margin: 20px auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Thanak Portfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div>
+    <h1>Welcome to My Portfolio</h1>
+    <p>IT Student | Networking | Cybersecurity | Programming</p>
+    <a href="#projects" class="btn btn-primary">View My Work</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container text-center">
+    <h2>About Me</h2>
+    <p>
+      I am an IT student passionate about networking, cybersecurity, and web development.
+      I aim to build real-world projects and develop skills to become a professional network engineer.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="section bg-light">
+  <div class="container text-center">
+    <h2>My Skills</h2>
+    <div class="row mt-4">
+
+      <div class="col-md-4">
+        <h5>Networking</h5>
+        <p>I have completed ITE CCNA and understand routing, switching, VLANs, and real lab configurations.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Cybersecurity</h5>
+        <p>Mastered tools like Nmap and Wireshark, with strong knowledge of network scanning and security basics.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Programming</h5>
+        <p>Experienced in Java, Python, C, C++, and C#, building practical projects and applications.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="text-center">Projects</h2>
+    <div class="row mt-4">
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="net.jpg" class="card-img-top" alt="Networking Project">
+          <div class="card-body text-center">
+            <h5>Networking Course Platform</h5>
+            <p>Designed a CCNA-based training system with labs and VLAN setup.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="cyber.jpg" class="card-img-top" alt="Cybersecurity Project">
+          <div class="card-body text-center">
+            <h5>Cybersecurity Training</h5>
+            <p>Created beginner cybersecurity lessons using tools like Nmap.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="code.jpg" class="card-img-top" alt="Programming Project">
+          <div class="card-body text-center">
+            <h5>Programming Website</h5>
+            <p>Developed a responsive website using HTML, CSS, and Bootstrap.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section bg-light">
+  <div class="container text-center">
+    <h2>Contact Me</h2>
+    <p><strong>Phone:</strong> +855 97 6463 347</p>
+
+    <img src="qr.png" alt="Telegram QR" class="qr-img">
+
+    <p>Scan to contact via Telegram</p>
+  </div>
+</section>
+
+<footer class="bg-dark text-white text-center p-3">
+  <p>© 2026 Thanak Portfolio</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
